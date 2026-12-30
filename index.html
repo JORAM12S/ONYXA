@@ -1,1 +1,129 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONYXA - Where Connections Become Conversations</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: #080808;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      padding: 35px 25px;
+      border: 1px solid #b89136;
+      border-radius: 18px;
+      background: #111;
+      box-shadow: 0 0 25px #b8913625;
+    }
+
+    .logo {
+      width: 180px;
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #d4af37;
+      letter-spacing: 5px;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: #c5a65a;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 35px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 25px;
+    }
+
+    input {
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 15px;
+      border: 1px solid #80652c;
+      border-radius: 8px;
+      background: #1c1c1c;
+      color: white;
+      font-size: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      background: #d4af37;
+      color: #080808;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .note {
+      margin-top: 25px;
+      color: #999;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <img src="onyxa-logo.png"
+         alt="ONYXA Logo"
+         class="logo"
+         onerror="this.style.display='none'">
+
+    <h1>ONYXA</h1>
+
+    <p class="tagline">
+      WHERE CONNECTIONS BECOME CONVERSATIONS
+    </p>
+
+    <h2>Welcome Back</h2>
+
+    <input type="email"
+           placeholder="Email address">
+
+    <input type="password"
+           placeholder="Password">
+
+    <button type="button"
+            onclick="alert('Login will be connected to Supabase next!')">
+      LOGIN
+    </button>
+
+    <p class="note">
+      Connect. Share. Converse.
+      <br><br>
+      Welcome to ONYXA.
+    </p>
+
+  </div>
+</body>
+</html>
+
